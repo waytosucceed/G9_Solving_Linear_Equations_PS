@@ -1,0 +1,365 @@
+{
+  "heading": "G9_Solving Linear Equations",
+  "topics": [
+    {
+      "heading": "Solving Linear Equations",
+      "questions": [
+   
+  {
+    "questionNo": 1,
+    "question": [
+      "Solve the equation:<br>4n + 5 = 29<br>",
+      "(Complete the steps by filling the blank boxes given below)<br>",
+      "Step 1: Subtract 5 from both sides to isolate the 'n' term:<br>",
+      "4n = ______<br>",
+      "Step 2: Divide both sides by 4 to find the value of n:<br>",
+      "n = ______"
+    ],
+    "input": ["", ""],
+    "answer": ["24", "6"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Which of the following equations is NOT equivalent to 6y = 24?<br> "
+    ],
+    "options": [
+      "y = 4",
+      "12y = 48",
+      "6y - 6 = 18",
+      "y + 4 = 24"
+    ],
+    "answer": 3
+  },
+ {
+  "questionNo": 3,
+  "question": [
+    "Solve the equation:<br>",
+    {
+      "fraction": {
+        "whole": "",
+        "numerator": "p",
+        "denominator": "4"
+      }
+    },
+    " - 3 = 5 <br>",
+    "(Complete the steps by filling the blank boxes given below) <br>",
+    "Step 1: Add 3 to both sides: <br>",
+    {
+      "fraction": {
+        "whole": "",
+        "numerator": "p",
+        "denominator": "4"
+      }
+    },
+    " = ______ <br>",
+    "Step 2: Multiply both sides by 4 to isolate p: <br>",
+    "p = ______"
+  ],
+  "input": ["", ""],
+  "answer": ["8", "32"]
+},
+  {
+    "questionNo": 4,
+    "question": [
+      "Show the next step only for the equation:<br>",
+      "8y + 3 = 5y - 12<br>",
+      "(Complete the steps by filling the blank boxes given below)<br>",
+      "Step 1: The instruction is to 'subtract 5y from both sides'.<br>",
+      "Step 2: Write the new equation showing the result of this single step:<br>",
+      "______ + 3 = ______"
+    ],
+    "input": ["", ""],
+    "answer": ["3y", "-12"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Solve the equation:<br>18 - 5m = 3"
+    ],
+    "options": [
+      "m = -3",
+      "m = 3",
+      "m = 4",
+      "m = -4"
+    ],
+    "answer": 1
+  },
+{
+  "questionNo": 6,
+  "question": [
+    "Solve the equation:<br>",
+    {
+      "fraction": {
+        "whole": "",
+        "numerator": "3k",
+        "denominator": "4"
+      }
+    },
+    " + 2 = 11"
+  ],
+  "options": [
+    "k = 12",
+    "k = 10",
+    "k = 15",
+    "k = 6"
+  ],
+  "answer": 0
+},
+  {
+  "questionNo": 7,
+  "question": [
+    "Make 'y' the subject of the following literal equation:<br>",
+    "w = x + yz <br>",
+    "(Complete the steps by filling the blank boxes given below) <br>",
+    "Step 1: Subtract 'x' from both sides to isolate the term with 'y': <br>",
+    "w - x = ______ <br>",
+    "Step 2: Divide both sides by 'z' to leave 'y' by itself: <br>",
+    "y = ",
+    {
+      "fraction": {
+        "whole": "",
+        "numerator": "w-x",
+        "denominator": "______"
+      }
+    }
+  ],
+  "input": ["", ""],
+  "answer": ["yz", "z"]
+},
+  {
+  "questionNo": 8,
+  "question": [
+    "Solve the equation:<br>",
+    {
+      "fraction": {
+        "whole": "",
+        "numerator": "3q + 4",
+        "denominator": "5" 
+      }
+    },
+    " = 25 <br>",
+    "(Complete the steps by filling the blank boxes given below) <br>",
+    "Step 1: Multiply both sides by 5 to clear the fraction: <br>",
+    "3q + 4 = ______ <br>",
+    "Step 2: Subtract 4 from both sides: <br>",
+    "3q = ______ <br>",
+    "Step 3: Divide both sides by 3: <br>",
+    "q = ______"
+  ],
+  "input": ["", "", ""],
+  "answer": ["25", "21", "7"]
+},
+  {
+    "questionNo": 9,
+    "question": [
+      "Consider the equation<br>6(3m + 2) = 24.<br>Which method will solve this equation in fewer steps?<br>",
+      " "
+    ],
+    "options": [
+      "Expanding the brackets first, then subtracting and dividing.",
+      "Dividing both sides by 6 first, then subtracting and dividing."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Solve the equation:<br>5(2y - 3) = 35"
+    ],
+    "options": [
+      "y = 8",
+      "y = 5",
+      "y = 3",
+      "y = 10"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Solve the equation<br>7(p - 3) = 56 by FIRST dividing both sides, rather than expanding the brackets.<br>",
+      "(Complete the steps by filling the blank boxes given below)<br>",
+      "Step 1: Divide both sides by 7 to remove the number outside the bracket:<br>",
+      "p - 3 = ______<br>",
+      "Step 2: Add 3 to both sides to solve for p:<br>",
+      "p = ______"
+    ],
+    "input": ["", ""],
+    "answer": ["8", "11"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Does m = 4 satisfy the equation 3(m + 2) = 4m + 2?<br>",
+      " "
+    ],
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": 0
+  },
+{
+  "questionNo": 13,
+  "question": [
+    "Make 'q' the subject of the following literal equation:<br>",
+    "p = ",
+    {
+      "fraction": {
+        "whole": "",
+        "numerator": "q-5",
+        "denominator": "k"
+      }
+    },
+    " <br>",
+    "(Complete the steps by filling the blank boxes given below) <br>",
+    "Step 1: Multiply both sides by 'k' to remove the fraction: <br>",
+    "______ = q - 5 <br>",
+    "Step 2: Add 5 to both sides to leave 'q' by itself: <br>",
+    "q = ______ + 5"
+  ],
+  "input": ["", ""],
+  "answer": ["pk", "pk"]
+},
+  {
+    "questionNo": 14,
+    "question": [
+      "Solve the equation:<br>",
+      "4(k + 5) - 2k = 26<br>",
+      "(Complete the steps by filling the blank boxes given below)<br>",
+      "Step 1: Expand the brackets:<br>",
+      "______ + 20 - 2k = 26<br>",
+      "Step 2: Collect the like 'k' terms:<br>",
+      "______ + 20 = 26<br>",
+      "Step 3: Subtract 20 from both sides:<br>",
+      "2k = ______<br>",
+      "Step 4: Divide by 2:<br>",
+      "k = ______"
+    ],
+    "input": ["", "", "", ""],
+    "answer": ["4k", "2k", "6", "3"]
+  },
+  {
+  "questionNo": 15,
+  "question": [
+    "Make 'x' the subject of the literal equation using factorisation: <br>",
+    "px = qx + r <br>",
+    "(Complete the steps by filling the blank boxes given below) <br>",
+    "Step 1: Subtract 'qx' from both sides to get all terms containing 'x' on the left side: <br>",
+    "px - ______ = r <br>",
+    "Step 2: Factorise the left side by taking out 'x' as a common factor: <br>",
+    "x(______ - ______) = r <br>",
+    "Step 3: Divide both sides by the bracketed expression to isolate 'x': <br>",
+    "x = ",
+    {
+      "fraction": {
+        "whole": "",
+        "numerator": "r",
+        "denominator": "______-______"
+      }
+    }
+  ],
+  "input": ["", "", "", "", ""],
+  "answer": ["qx", "p", "q", "p", "q"]
+},
+  {
+    "questionNo": 16,
+    "question": [
+      "Solve the equation:<br>7b - 4 = 2b + 21"
+    ],
+    "options": [
+      "b = 3",
+      "b = 5",
+      "b = 4",
+      "b = -5"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Solve the equation:<br>",
+      "5 - 3d = 17 - 7d<br>",
+      "(Complete the steps by filling the blank boxes given below)<br>",
+      "Step 1: Add 7d to both sides to make the 'd' terms positive:<br>",
+      "5 + ______ = 17<br>",
+      "Step 2: Subtract 5 from both sides:<br>",
+      "4d = ______<br>",
+      "Step 3: Divide both sides by 4:<br>",
+      "d = ______"
+    ],
+    "input": ["", "", ""],
+    "answer": ["4d", "12", "3"]
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Solve the equation:<br>",
+      "2(4y + 3) = 5(2y - 1)"
+    ],
+    "options": [
+      "y = 4.5",
+      "y = 5.5",
+      "y = 6.5",
+      "y = -5.5"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Spot the error in the following student's working out for the equation<br>",
+      "5(p - 3) = 3p + 9<br>",
+      "Student's Working:<br>",
+      "Line 1: 5p - 3 = 3p + 9<br>",
+      "Line 2: 2p - 3 = 9<br>",
+      "Line 3: 2p = 12<br>",
+      "Line 4: p = 6<br>",
+      "(Complete the steps by filling the blank boxes given below)<br>",
+      "Step 1: Look at Line 1. The student forgot to use the distributive law properly.<br>",
+      "Step 2: What should the correct expansion in Line 1 be?<br>",
+      "5p - ______ = 3p + 9<br>",
+      "Step 3: Continuing from the correct Line 1, subtract 3p from both sides:<br>",
+      "2p - 15 = ______<br>",
+      "Step 4: Add 15 to both sides, then divide by 2 to find the correct final answer:<br>",
+      "p = ______"
+    ],
+    "input": ["", "", ""],
+    "answer": ["15", "9", "12"]
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Find the number of solutions for the equation<br>",
+      "5(y + 3) = 5y + 15<br>",
+      " "
+    ],
+    "options": [
+      "One unique solution",
+      "No solution",
+      "Infinitely many solutions"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": [
+      "Find the number of solutions for the equation<br>",
+      "2(4m + 5) = 8m - 3<br>",
+      " "
+    ],
+    "options": [
+      "One unique solution",
+      "No solution",
+      "Infinitely many solutions"
+    ],
+    "answer": 1
+  }
+
+]
+
+
+    }
+  ]
+}
